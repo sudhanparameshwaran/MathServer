@@ -42,6 +42,7 @@ Render the result to the HTML template.
 Publish the website in Localhost.
 
 ## PROGRAM:
+```
 
 fun.html
 
@@ -90,6 +91,7 @@ from jdapp import views
 
 urlpatterns = [path('', views.Churn_rate, name='Churn_rate'),]
 
+```
 ## OUTPUT - SERVER SIDE:
 
 ![alt text](image.png)
